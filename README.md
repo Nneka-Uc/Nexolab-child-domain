@@ -67,6 +67,7 @@ dcdiag /q
 ```
 
 `Get-ADForest` should list both domains, and `repadmin /replsummary` should show 0 failures.
+![image of the result](https://github.com/Nneka-Uc/Nexolab-child-domain/blob/v1/Screenshot/Screenshot%202026-12-01%20015038.png)
 
 ## Troubleshooting
 
